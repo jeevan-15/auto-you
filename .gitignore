@@ -1,0 +1,7 @@
+output/
+work/
+models/
+__pycache__/
+*.tmp
+run.log
+.env
